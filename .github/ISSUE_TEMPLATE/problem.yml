@@ -1,0 +1,24 @@
+name: Got a problem for me?
+description: Something annoying that an app could fix
+title: "Problem: "
+body:
+  - type: markdown
+    attributes:
+      value: Big, small or slightly silly, all welcome. This page is public, so please leave out anything private.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What keeps annoying you?
+      placeholder: Every time I try to..., I end up...
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you deal with it now?
+      placeholder: A spreadsheet, a sticky note, quiet suffering
+  - type: input
+    id: who
+    attributes:
+      label: Who else has this problem?
+      placeholder: Just me, my whole class, everyone with a cat
